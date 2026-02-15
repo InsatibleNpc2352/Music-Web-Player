@@ -1,0 +1,15 @@
+/* stylelint-disable at-rule-no-unknown */
+/* Tailwind directives recognized by PostCSS/Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+
+/* Optional: Custom Scrollbar hiding for clean UI */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
